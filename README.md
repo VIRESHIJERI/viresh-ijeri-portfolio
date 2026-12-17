@@ -15,19 +15,19 @@ A responsive, editorial-style personal portfolio built with **HTML5, CSS3, and v
 ## Preview
 
 ### Home
-![Portfolio home page](assets/screenshots/home.png)
+![Portfolio home page](portfolio/assets/screenshots/home.png)
 
 ### About
-![Portfolio about section](assets/screenshots/about.png)
+![Portfolio about section](portfolio/assets/screenshots/about.png)
 
 ### Selected projects
-![Portfolio projects section](assets/screenshots/projects.png)
+![Portfolio projects section](portfolio/assets/screenshots/projects.png)
 
 ### Skills
-![Portfolio skills section](assets/screenshots/skills.png)
+![Portfolio skills section](portfolio/assets/screenshots/skills.png)
 
 ### Learning journey
-![Portfolio learning journey section](assets/screenshots/journey.png)
+![Portfolio learning journey section](portfolio/assets/screenshots/journey.png)
 
 ---
 
@@ -165,3 +165,4 @@ Cambridge Institute of Technology, Bengaluru
 ## License
 
 Released under the MIT License. See [`LICENSE`](LICENSE) for details.
+
