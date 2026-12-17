@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viresh Ijeri, aspiring software engineer</title>
+<meta name="description" content="Portfolio of Viresh Ijeri, CSE student and MERN stack developer in Bengaluru.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="progress"></div>
+<header id="nav">
+  <a class="logo" href="#home">VI</a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section id="home" class="hero dark">
+  <svg class="lines" viewBox="0 0 800 800" aria-hidden="true"></svg>
+  <h1><span>Designing and Building</span><span>Digital Experiences.</span></h1>
+  <p>I’m Viresh Ijeri, an aspiring software engineer and MERN stack developer with a strong interest in backend systems.</p>
+  <div class="actions"><a class="btn solid" href="#projects">View projects</a><a class="btn" href="#journey">Explore my journey</a><a class="btn resume" href="resume.pdf" download>Download resume</a></div>
+  <a class="cue" href="#about">Scroll</a>
+</section>
+
+<section id="about" class="split">
+  <h2 class="reveal">Curious About Technology.<br>Driven by Building.</h2>
+  <div class="reveal">
+    <p class="lead">I’m a second-year Computer Science Engineering student at Cambridge Institute of Technology, Bengaluru (CGPA 7.9/10). I enjoy turning ideas into working software and exploring how interfaces, backends and databases fit together.</p>
+    <ul class="list"><li>Full-stack development</li><li>Backend engineering and REST APIs</li><li>Database design</li><li>Data structures and algorithms</li><li>Docker, Kubernetes, cloud and DevOps</li></ul>
+  </div>
+</section>
+
+<section id="projects" class="dark">
+  <h2 class="reveal">Selected work</h2>
+  <article class="project reveal">
+    <div class="art a1" aria-hidden="true">Unfazed</div>
+    <div><h3>01. Unfazed</h3><p class="status">Live</p><p>A practice management platform for mental health professionals, covering bookings, client records, billing, notes and communication.</p><p class="tags">React, Node.js, MongoDB, Tailwind CSS, Razorpay</p><a href="https://unfazed-ai.vercel.app/">Visit live site</a> <a href="https://github.com/VIRESHIJERI/unfazed-ai">View code</a></div>
+  </article>
+  <article class="project reveal">
+    <div class="art a2" aria-hidden="true">NGO Connect</div>
+    <div><h3>02. NGO Connect</h3><p class="status">In development</p><p>A community platform planned to connect NGOs, volunteers and supporters, with resource and donation coordination.</p><p class="tags">Community platform</p></div>
+  </article>
+  <article class="project reveal">
+    <div class="art a3" aria-hidden="true">Blog API</div>
+    <div><h3>03. Blog REST API</h3><p class="status">Backend project</p><p>A backend project for practising REST API design around blog management.</p><p class="tags">REST API</p><a href="https://github.com/VIRESHIJERI/BLOG-REST-API">View code</a></div>
+  </article>
+  <article class="project reveal">
+    <div class="art a4" aria-hidden="true">DevOps Lab</div>
+    <div><h3>04. MERN DevOps Lab</h3><p class="status">Planned / in progress</p><p>A practical lab for learning how to containerise and deploy applications.</p><p class="tags">Docker, Docker Compose, Kubernetes, GitHub Actions, CI/CD</p></div>
+  </article>
+</section>
+
+<section id="skills">
+  <h2 class="reveal">Skills and study</h2>
+  <dl class="rows reveal">
+    <dt>Frontend</dt><dd>HTML, CSS, JavaScript, React.js</dd>
+    <dt>Backend</dt><dd>Node.js, Express.js, REST APIs</dd>
+    <dt>Database</dt><dd>MongoDB, MySQL, SQL</dd>
+    <dt>Programming</dt><dd>Java, C</dd>
+    <dt>Tools</dt><dd>Git, GitHub, VS Code, Postman</dd>
+    <dt>Learning now</dt><dd>Docker, Kubernetes, CI/CD, cloud</dd>
+  </dl>
+  <h3 class="reveal">Certifications</h3>
+  <dl class="rows reveal">
+    <dt>Completed</dt><dd>Introduction to Unix, Foundation of Linux, Java Programming Language, UNLOX Generative AI, UNLOX MERN Stack Web Development</dd>
+    <dt>In progress</dt><dd>UNLOX Data Structures and Algorithms, UNLOX DBMS and SQL, UNLOX Software Engineering</dd>
+  </dl>
+</section>
+
+<section id="journey" class="dark split">
+  <h2 class="reveal">The learning journey</h2>
+  <ol class="time reveal"><li>Computer Science Engineering</li><li>Java programming</li><li>Data structures and algorithms</li><li>MERN stack development</li><li>Backend engineering</li><li>Docker and Kubernetes</li><li>Building real-world projects</li></ol>
+</section>
+
+<section id="activity">
+  <h2 class="reveal">Code and problem solving</h2>
+  <p class="lead reveal">Repositories live on GitHub. My DSA practice is ongoing.</p>
+  <div class="actions reveal"><a class="btn" href="https://github.com/VIRESHIJERI">GitHub</a><a class="btn" id="leetcode" hidden>LeetCode</a></div>
+</section>
+
+<section id="contact" class="dark split">
+  <div class="reveal"><h2>Have an Opportunity or an Interesting Idea?</h2>
+    <p>Let’s build something meaningful.</p>
+    <p><a id="email">Email me</a><br><a href="https://www.linkedin.com/in/viresh-ijeri-760690383/">LinkedIn</a><br><a href="https://github.com/VIRESHIJERI">GitHub</a><br><a class="resume" href="resume.pdf" download>Download resume</a></p></div>
+  <form id="form" class="reveal">
+    <label>Name<input name="name" required></label>
+    <label>Email<input name="email" type="email" required></label>
+    <label>Message<textarea name="message" rows="4" required></textarea></label>
+    <button class="btn solid">Send message</button>
+    <p id="note" role="status"></p>
+  </form>
+</section>
+</main>
+<footer class="dark"><p class="big">Viresh Ijeri</p><p>Bengaluru. <a href="#home">Back to top</a></p></footer>
+<script src="js/main.js"></script>
+</body></html>
